@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cwngmjxaq037t"]
+
+[ext_resource type="Script" path="res://skripte/spieler.gd" id="1_iwbxm"]
+[ext_resource type="Texture2D" path="res://assets/wheinachtsman.png" id="2_58siv"] 3adadff56b48202a7cd6fce18aa67b522766e175
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_aclia"]
+radius = 14.0
+height = 44.0
+
+[node name="Spieler" type="CharacterBody2D" unique_id=610973525]
+script = ExtResource("1_iwbxm")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1950901761]
+texture_filter = 1
+scale = Vector2(1.6, 1.6785715)
+texture = ExtResource("2_58siv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1298029641]
+shape = SubResource("CapsuleShape2D_aclia")
